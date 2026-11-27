@@ -2,8 +2,8 @@ import csv
 import datetime
 import pathlib
 
-CSV_PATH     = pathlib.Path("D:/Robotik/violations.csv")
-SUMMARY_PATH = pathlib.Path("D:/Robotik/session_summary.txt")
+CSV_PATH     = pathlib.Path(__file__).resolve().parent / "violations.csv"
+SUMMARY_PATH = pathlib.Path(__file__).resolve().parent / "session_summary.txt"
 
 _session_start: datetime.datetime | None = None
 

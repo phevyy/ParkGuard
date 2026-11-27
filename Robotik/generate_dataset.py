@@ -7,7 +7,7 @@ import os, random, pathlib
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 # ── Dizinler ────────────────────────────────────────────────────────────
-BASE   = pathlib.Path("D:/Robotik/dataset")
+BASE   = pathlib.Path(__file__).resolve().parent / "dataset"
 for split in ("train", "val"):
     (BASE / "images" / split).mkdir(parents=True, exist_ok=True)
     (BASE / "labels" / split).mkdir(parents=True, exist_ok=True)

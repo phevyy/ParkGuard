@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Runtime output
+Robotik/violations.csv
+Robotik/session_summary.txt
+Robotik/run_log.txt
+
+# Base weights (downloaded automatically by train.py)
+Robotik/yolo*.pt
+
+# Local tool settings
+.claude/

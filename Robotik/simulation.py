@@ -1,3 +1,4 @@
+import pathlib
 import pygame
 import random
 import sys
@@ -108,7 +109,7 @@ def main():
                       patrol_waypoints=waypoints)
     robot.set_corridor_y(lot.corridor_y())
 
-    detector  = Detector(screen, model_path="D:/Robotik/models/best.pt")
+    detector  = Detector(screen, model_path=str(pathlib.Path(__file__).resolve().parent / "models" / "best.pt"))
     dashboard = Dashboard(screen, HEIGHT)
     dashboard.set_scenario(sname)
 

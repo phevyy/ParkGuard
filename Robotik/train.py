@@ -4,8 +4,8 @@ YOLO11 engelli plaka dedektörü eğitim scripti.
 """
 import pathlib, sys, yaml
 
-DATASET_DIR = pathlib.Path("D:/Robotik/dataset")
-MODEL_DIR   = pathlib.Path("D:/Robotik/models")
+DATASET_DIR = pathlib.Path(__file__).resolve().parent / "dataset"
+MODEL_DIR   = pathlib.Path(__file__).resolve().parent / "models"
 MODEL_DIR.mkdir(exist_ok=True)
 
 # ── dataset.yaml ─────────────────────────────────────────────────────────
@@ -62,7 +62,6 @@ if best.exists():
     import shutil
     shutil.copy(best, MODEL_DIR / "best.pt")
     print(f"\nEn iyi model kaydedildi: {MODEL_DIR / 'best.pt'}")
-    print("Simülasyonda kullanmak icin:")
-    print("  detector = Detector(screen, model_path='D:/Robotik/models/best.pt')")
+    print("simulation.py bu modeli otomatik olarak kullanir.")
 else:
     print("best.pt bulunamadi, kontrol et.")
